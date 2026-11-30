@@ -1,0 +1,433 @@
+Kernel,Features,rank_test_score,mean_test_score,std_test_score,params,Validation open-day MAE
+linear,month_dummies_plus_interactions,1,-99.14435598118081,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.2}",99.14435598118081
+linear,month_dummies_plus_interactions,2,-99.14681537653823,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.2}",99.14681537653823
+linear,month_dummies_plus_interactions,3,-99.18103962932254,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.2}",99.18103962932254
+linear,month_dummies_plus_interactions,4,-99.85003085771405,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.2}",99.85003085771405
+poly,retail_event_calendar,1,-100.85094234522671,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",100.85094234522671
+poly,retail_event_calendar,2,-100.97573346976068,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",100.97573346976068
+linear,month_dummies_plus_interactions,5,-101.00955454630963,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.03}",101.00955454630963
+linear,month_dummies_plus_interactions,6,-101.04940296625321,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.03}",101.04940296625321
+linear,month_dummies_plus_interactions,7,-101.13972036058503,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.03}",101.13972036058503
+poly,retail_event_calendar,3,-101.42880445764192,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",101.42880445764192
+poly,retail_event_calendar,4,-101.48011719066876,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",101.48011719066876
+linear,month_dummies_plus_interactions,8,-101.65068910001054,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.03}",101.65068910001054
+linear,retail_event_calendar,1,-101.7631351510212,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.1}",101.7631351510212
+linear,retail_event_calendar,2,-101.81997977816798,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.1}",101.81997977816798
+linear,retail_event_calendar,3,-101.83105465346506,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.1}",101.83105465346506
+linear,retail_event_calendar,4,-101.95922911304243,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.03}",101.95922911304243
+linear,retail_event_calendar,5,-102.09487010851143,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.1}",102.09487010851143
+linear,retail_event_calendar,6,-102.12022877652814,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.03}",102.12022877652814
+linear,retail_event_calendar,7,-102.14738062543594,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.03}",102.14738062543594
+linear,retail_event_calendar,8,-102.16183473520778,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.03}",102.16183473520778
+linear,retail_event_calendar,9,-102.3320011391318,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.2}",102.3320011391318
+linear,retail_event_calendar,10,-102.37721763653721,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.2}",102.37721763653721
+linear,retail_event_calendar,11,-102.38394156557248,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.2}",102.38394156557248
+linear,month_dummies_plus_interactions,9,-102.42768323511416,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.1}",102.42768323511416
+linear,retail_event_calendar,12,-102.43332201021208,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.2}",102.43332201021208
+linear,month_dummies_plus_interactions,10,-102.43704030446335,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.1}",102.43704030446335
+linear,month_dummies_plus_interactions,11,-102.45171481132463,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.1}",102.45171481132463
+linear,month_dummies_plus_interactions,12,-102.46393611101172,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.1}",102.46393611101172
+poly,month_dummies_plus_interactions,1,-102.58078096453366,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",102.58078096453366
+poly,month_dummies_plus_interactions,2,-103.7151985391631,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",103.7151985391631
+poly,month_dummies_plus_interactions,3,-104.82739845231387,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",104.82739845231387
+poly,retail_event_calendar,5,-105.30086871362583,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",105.30086871362583
+poly,month_dummies_plus_interactions,4,-105.60855920084646,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",105.60855920084646
+rbf,month_dummies_plus_interactions,1,-106.72353894956201,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.01}",106.72353894956201
+poly,retail_event_calendar,6,-106.72814080823036,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",106.72814080823036
+rbf,retail_event_calendar,1,-107.43523822280336,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.01}",107.43523822280336
+poly,retail_event_calendar,7,-108.6898319011479,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",108.6898319011479
+poly,retail_event_calendar,8,-109.4075670327107,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",109.4075670327107
+rbf,retail_event_calendar,2,-109.95650853059989,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.01}",109.95650853059989
+rbf,month_dummies_plus_interactions,2,-110.28409945335406,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.01}",110.28409945335406
+poly,retail_event_calendar,9,-110.56903331796225,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",110.56903331796225
+rbf,month_dummies_plus_interactions,3,-111.07828377049418,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.01}",111.07828377049418
+rbf,retail_event_calendar,3,-111.15113282432927,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.01}",111.15113282432927
+poly,month_dummies_plus_interactions,5,-111.60626144535088,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",111.60626144535088
+poly,retail_event_calendar,10,-112.56050887258823,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",112.56050887258823
+poly,month_dummies_plus_interactions,6,-112.71662297310401,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",112.71662297310401
+poly,month_dummies_plus_interactions,7,-112.89013450417919,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",112.89013450417919
+poly,month_dummies_plus_interactions,8,-113.19914468972688,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",113.19914468972688
+sigmoid,month_dummies_plus_interactions,1,-113.2659840249885,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",113.2659840249885
+rbf,retail_event_calendar,4,-113.29463409805294,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.01}",113.29463409805294
+sigmoid,month_dummies_plus_interactions,2,-114.46252547056585,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",114.46252547056585
+rbf,month_dummies_plus_interactions,4,-116.08931610659356,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.01}",116.08931610659356
+poly,retail_event_calendar,11,-116.5270422531189,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",116.5270422531189
+poly,month_dummies_plus_interactions,9,-116.74036186172704,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",116.74036186172704
+sigmoid,retail_event_calendar,1,-116.94359258331092,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",116.94359258331092
+poly,month_dummies_plus_interactions,10,-117.3351662583411,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",117.3351662583411
+sigmoid,retail_event_calendar,2,-118.01267471298854,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",118.01267471298854
+poly,retail_event_calendar,12,-118.39681342223332,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",118.39681342223332
+rbf,retail_event_calendar,5,-118.81074261829382,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.01}",118.81074261829382
+poly,retail_event_calendar,13,-119.07471152660386,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",119.07471152660386
+rbf,month_dummies_plus_interactions,5,-119.84121459645417,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.01}",119.84121459645417
+rbf,month_dummies_plus_interactions,6,-120.46026024217805,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.01}",120.46026024217805
+poly,retail_event_calendar,14,-120.58372919568512,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",120.58372919568512
+poly,retail_event_calendar,15,-121.10064136676608,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",121.10064136676608
+poly,retail_event_calendar,16,-121.10304973636605,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",121.10304973636605
+linear,baseline_7,1,-121.24858166794371,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.2}",121.24858166794371
+linear,baseline_7,2,-121.33514771853608,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.2}",121.33514771853608
+linear,baseline_7,3,-121.3505520662903,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.2}",121.3505520662903
+linear,baseline_7,4,-121.44837914468175,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.2}",121.44837914468175
+rbf,retail_event_calendar,6,-121.55313512797821,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 'scale'}",121.55313512797821
+linear,baseline_7,5,-121.88601864538441,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.1}",121.88601864538441
+rbf,retail_event_calendar,7,-121.94056602689672,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.01}",121.94056602689672
+linear,baseline_7,6,-122.16395466306821,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.1}",122.16395466306821
+linear,baseline_7,7,-122.19409179714299,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.1}",122.19409179714299
+linear,baseline_7,8,-122.19450489160204,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.1}",122.19450489160204
+poly,retail_event_calendar,17,-122.41666340466892,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",122.41666340466892
+poly,retail_event_calendar,18,-123.77602588569592,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",123.77602588569592
+rbf,month_dummies_plus_interactions,7,-124.03338296306492,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 'scale'}",124.03338296306492
+poly,retail_event_calendar,19,-124.47337140200116,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",124.47337140200116
+rbf,retail_event_calendar,8,-124.67674347443406,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 'scale'}",124.67674347443406
+poly,baseline_7,1,-125.0023741432598,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",125.0023741432598
+linear,baseline_7,9,-125.10610823967272,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.03}",125.10610823967272
+sigmoid,baseline_7,1,-125.38204807964621,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",125.38204807964621
+linear,baseline_7,10,-125.464259332346,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.03}",125.464259332346
+linear,baseline_7,11,-125.47088765000537,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.03}",125.47088765000537
+linear,baseline_7,12,-125.49168544467365,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.03}",125.49168544467365
+poly,retail_event_calendar,20,-125.75606246974002,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",125.75606246974002
+sigmoid,baseline_7,2,-125.79242908697502,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",125.79242908697502
+poly,retail_event_calendar,21,-125.80322417831745,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",125.80322417831745
+rbf,retail_event_calendar,9,-126.21420193244192,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 'scale'}",126.21420193244192
+poly,baseline_7,2,-126.76675136331127,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",126.76675136331127
+rbf,month_dummies_plus_interactions,8,-127.4854013085086,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 'scale'}",127.4854013085086
+poly,retail_event_calendar,22,-128.1556873681149,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",128.1556873681149
+poly,baseline_7,3,-128.3620090400424,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",128.3620090400424
+rbf,baseline_7,1,-128.58109985328687,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.01}",128.58109985328687
+rbf,retail_event_calendar,10,-128.66341457187414,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 'scale'}",128.66341457187414
+rbf,retail_event_calendar,11,-128.91264904463125,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.01}",128.91264904463125
+poly,baseline_7,4,-128.9607483368377,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",128.9607483368377
+poly,month_dummies_plus_interactions,11,-129.297350590397,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",129.297350590397
+rbf,month_dummies_plus_interactions,9,-129.3003924475188,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 'scale'}",129.3003924475188
+rbf,baseline_7,2,-129.48922996375543,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.01}",129.48922996375543
+rbf,baseline_7,3,-129.61914284573453,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.01}",129.61914284573453
+poly,month_dummies_plus_interactions,12,-130.14485570925297,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",130.14485570925297
+poly,retail_event_calendar,23,-130.28604117300515,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",130.28604117300515
+poly,month_dummies_plus_interactions,13,-130.5035755488933,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",130.5035755488933
+poly,month_dummies_plus_interactions,14,-131.28641562040056,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",131.28641562040056
+poly,month_dummies_plus_interactions,15,-131.6132927136429,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",131.6132927136429
+poly,retail_event_calendar,24,-131.74564060214917,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",131.74564060214917
+poly,month_dummies_plus_interactions,16,-131.9042454153844,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",131.9042454153844
+poly,baseline_7,5,-132.03277652629072,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",132.03277652629072
+poly,month_dummies_plus_interactions,17,-132.1979460305112,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",132.1979460305112
+poly,month_dummies_plus_interactions,18,-132.44182305057717,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",132.44182305057717
+poly,retail_event_calendar,25,-132.8355379473555,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",132.8355379473555
+poly,baseline_7,6,-133.1693284322901,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",133.1693284322901
+poly,month_dummies_plus_interactions,19,-133.3858474471499,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",133.3858474471499
+poly,baseline_7,7,-133.76197119608685,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",133.76197119608685
+poly,month_dummies_plus_interactions,20,-134.12299877339876,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",134.12299877339876
+poly,baseline_7,8,-134.1287468976687,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",134.1287468976687
+poly,baseline_7,9,-134.9132842526498,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",134.9132842526498
+poly,baseline_7,10,-135.08753657464624,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",135.08753657464624
+sigmoid,month_dummies_plus_interactions,3,-135.9683063921226,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",135.9683063921226
+poly,retail_event_calendar,26,-136.21089215341365,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",136.21089215341365
+poly,month_dummies_plus_interactions,21,-136.66203307619816,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",136.66203307619816
+rbf,retail_event_calendar,12,-137.07374499636634,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 'scale'}",137.07374499636634
+sigmoid,baseline_7,3,-137.60589482787492,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",137.60589482787492
+rbf,retail_event_calendar,13,-138.57355594379007,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 'scale'}",138.57355594379007
+rbf,month_dummies_plus_interactions,10,-139.25326034211176,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 'scale'}",139.25326034211176
+sigmoid,baseline_7,4,-139.28345411318494,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",139.28345411318494
+rbf,baseline_7,4,-139.37175595977598,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.01}",139.37175595977598
+sigmoid,month_dummies_plus_interactions,4,-139.51956561384281,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",139.51956561384281
+poly,month_dummies_plus_interactions,22,-140.76453161666487,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",140.76453161666487
+poly,month_dummies_plus_interactions,23,-140.88427886148207,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",140.88427886148207
+poly,retail_event_calendar,27,-140.90016532246452,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",140.90016532246452
+rbf,baseline_7,5,-141.21641475900066,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.01}",141.21641475900066
+sigmoid,retail_event_calendar,3,-141.3508100788104,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",141.3508100788104
+poly,baseline_7,11,-141.62886540430878,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",141.62886540430878
+sigmoid,retail_event_calendar,4,-142.40740262897666,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",142.40740262897666
+poly,baseline_7,12,-142.58838558795057,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",142.58838558795057
+rbf,baseline_7,6,-142.5966277317772,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 'scale'}",142.5966277317772
+rbf,baseline_7,7,-143.62707203680398,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 'scale'}",143.62707203680398
+sigmoid,baseline_7,5,-143.7923115554195,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",143.7923115554195
+rbf,baseline_7,8,-143.96086108861644,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.01}",143.96086108861644
+poly,month_dummies_plus_interactions,24,-144.51831356799752,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",144.51831356799752
+rbf,baseline_7,9,-144.7197645543393,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 'scale'}",144.7197645543393
+rbf,month_dummies_plus_interactions,11,-144.7659855043372,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.01}",144.7659855043372
+poly,month_dummies_plus_interactions,25,-144.9336171912727,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",144.9336171912727
+rbf,retail_event_calendar,14,-145.27547853117966,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.01}",145.27547853117966
+poly,retail_event_calendar,28,-145.3991683475791,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",145.3991683475791
+rbf,retail_event_calendar,15,-145.6353795933688,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.01}",145.6353795933688
+poly,retail_event_calendar,29,-145.85276319667625,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",145.85276319667625
+rbf,month_dummies_plus_interactions,12,-146.35908592400358,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.01}",146.35908592400358
+sigmoid,baseline_7,6,-146.37646363207406,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",146.37646363207406
+poly,baseline_7,13,-146.38444165530873,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",146.38444165530873
+poly,baseline_7,14,-147.01316142325726,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",147.01316142325726
+rbf,month_dummies_plus_interactions,13,-147.28529791592243,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.01}",147.28529791592243
+poly,retail_event_calendar,30,-147.33470093701567,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",147.33470093701567
+rbf,retail_event_calendar,16,-147.3987190617517,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.01}",147.3987190617517
+poly,retail_event_calendar,31,-147.65699345831268,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",147.65699345831268
+rbf,baseline_7,10,-148.0164566709879,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.1}",148.0164566709879
+rbf,retail_event_calendar,17,-148.24944144889406,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.01}",148.24944144889406
+rbf,retail_event_calendar,18,-148.68031679613543,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 'scale'}",148.68031679613543
+rbf,baseline_7,11,-149.1659160246901,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.1}",149.1659160246901
+rbf,baseline_7,12,-149.33623572157745,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.1}",149.33623572157745
+rbf,month_dummies_plus_interactions,14,-149.5601785966993,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 'scale'}",149.5601785966993
+rbf,month_dummies_plus_interactions,15,-150.86719722956576,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.01}",150.86719722956576
+poly,baseline_7,15,-151.14616490467216,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",151.14616490467216
+poly,baseline_7,16,-151.3167029933829,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",151.3167029933829
+poly,month_dummies_plus_interactions,26,-151.8496941494709,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",151.8496941494709
+rbf,baseline_7,13,-152.56460890403818,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.01}",152.56460890403818
+rbf,month_dummies_plus_interactions,16,-152.75293618924763,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 'scale'}",152.75293618924763
+rbf,retail_event_calendar,19,-153.20348591369097,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.01}",153.20348591369097
+poly,baseline_7,17,-153.26786479583225,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",153.26786479583225
+rbf,baseline_7,14,-153.40667485849045,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.01}",153.40667485849045
+sigmoid,month_dummies_plus_interactions,5,-154.61932769751135,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",154.61932769751135
+sigmoid,month_dummies_plus_interactions,6,-154.94959348297655,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",154.94959348297655
+poly,baseline_7,18,-155.59992778488302,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",155.59992778488302
+rbf,baseline_7,15,-155.916898570843,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 'scale'}",155.916898570843
+poly,baseline_7,19,-156.1052663056259,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",156.1052663056259
+rbf,baseline_7,16,-156.32500830834246,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 'scale'}",156.32500830834246
+rbf,baseline_7,17,-156.79881681637158,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.01}",156.79881681637158
+sigmoid,retail_event_calendar,5,-157.77109021134024,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",157.77109021134024
+rbf,baseline_7,18,-158.12362137634378,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 'scale'}",158.12362137634378
+poly,month_dummies_plus_interactions,27,-158.72002968603903,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",158.72002968603903
+poly,baseline_7,20,-159.01996194848158,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",159.01996194848158
+poly,month_dummies_plus_interactions,28,-159.79452816275855,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",159.79452816275855
+sigmoid,retail_event_calendar,6,-160.19227779094473,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",160.19227779094473
+rbf,baseline_7,19,-160.61540989986648,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 'scale'}",160.61540989986648
+rbf,month_dummies_plus_interactions,17,-161.3715029765846,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 'scale'}",161.3715029765846
+rbf,baseline_7,20,-161.64982307181606,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.01}",161.64982307181606
+poly,month_dummies_plus_interactions,29,-161.8394767949027,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",161.8394767949027
+poly,month_dummies_plus_interactions,30,-161.88898714123192,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",161.88898714123192
+rbf,month_dummies_plus_interactions,18,-162.15941360206017,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.01}",162.15941360206017
+rbf,baseline_7,21,-162.6857898511478,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.01}",162.6857898511478
+rbf,month_dummies_plus_interactions,19,-162.76867288920977,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 'scale'}",162.76867288920977
+rbf,retail_event_calendar,20,-162.86060020802478,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 'scale'}",162.86060020802478
+poly,baseline_7,21,-163.04212307481163,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",163.04212307481163
+poly,month_dummies_plus_interactions,31,-163.07290367945387,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",163.07290367945387
+rbf,retail_event_calendar,21,-163.67488253306792,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 'scale'}",163.67488253306792
+rbf,baseline_7,22,-165.09443797315643,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.1}",165.09443797315643
+poly,baseline_7,22,-165.14837814958616,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",165.14837814958616
+rbf,month_dummies_plus_interactions,20,-165.15687876214236,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.01}",165.15687876214236
+poly,baseline_7,23,-165.64644944708937,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",165.64644944708937
+rbf,baseline_7,23,-166.24849180676372,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.1}",166.24849180676372
+rbf,baseline_7,24,-166.412998365429,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 'scale'}",166.412998365429
+poly,baseline_7,24,-166.50467944231625,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",166.50467944231625
+rbf,retail_event_calendar,22,-166.52461101636942,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 'scale'}",166.52461101636942
+rbf,month_dummies_plus_interactions,21,-166.78022994660665,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 'scale'}",166.78022994660665
+rbf,baseline_7,25,-166.8331882151102,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.01}",166.8331882151102
+poly,baseline_7,25,-167.4118585665186,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",167.4118585665186
+poly,month_dummies_plus_interactions,32,-167.84406188382016,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",167.84406188382016
+poly,baseline_7,26,-167.87838009149837,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",167.87838009149837
+sigmoid,baseline_7,7,-168.00378161327052,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",168.00378161327052
+sigmoid,month_dummies_plus_interactions,7,-168.49271395827466,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",168.49271395827466
+sigmoid,month_dummies_plus_interactions,8,-168.51597364621952,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",168.51597364621952
+poly,retail_event_calendar,32,-170.03025000072105,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",170.03025000072105
+poly,month_dummies_plus_interactions,33,-170.2545502019155,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",170.2545502019155
+poly,month_dummies_plus_interactions,34,-170.44831322180235,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",170.44831322180235
+rbf,baseline_7,26,-170.50581326681623,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 'scale'}",170.50581326681623
+poly,month_dummies_plus_interactions,35,-170.86247259802929,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",170.86247259802929
+rbf,baseline_7,27,-171.5186757284454,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.1}",171.5186757284454
+rbf,month_dummies_plus_interactions,22,-173.06562708262183,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 'scale'}",173.06562708262183
+rbf,baseline_7,28,-173.53842668730297,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.1}",173.53842668730297
+rbf,baseline_7,29,-173.99135938861264,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.1}",173.99135938861264
+sigmoid,baseline_7,8,-175.03091866718754,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",175.03091866718754
+poly,retail_event_calendar,33,-175.4944887439339,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",175.4944887439339
+rbf,baseline_7,30,-175.53833489096658,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.1}",175.53833489096658
+poly,baseline_7,27,-175.83846167748487,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",175.83846167748487
+poly,retail_event_calendar,34,-176.00855792867728,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",176.00855792867728
+poly,retail_event_calendar,35,-177.68607757943826,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",177.68607757943826
+poly,month_dummies_plus_interactions,36,-178.40045399959763,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",178.40045399959763
+poly,baseline_7,28,-178.77786912304654,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",178.77786912304654
+poly,retail_event_calendar,36,-179.03837758712314,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",179.03837758712314
+poly,retail_event_calendar,37,-179.32848729015788,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",179.32848729015788
+rbf,month_dummies_plus_interactions,23,-179.782331256592,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.1}",179.782331256592
+rbf,month_dummies_plus_interactions,24,-179.8844506795004,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.1}",179.8844506795004
+rbf,month_dummies_plus_interactions,25,-179.93544591944286,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.1}",179.93544591944286
+rbf,month_dummies_plus_interactions,26,-180.7268806993651,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.1}",180.7268806993651
+rbf,month_dummies_plus_interactions,27,-181.33405325164793,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.1}",181.33405325164793
+poly,baseline_7,29,-181.45670617488986,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",181.45670617488986
+rbf,month_dummies_plus_interactions,28,-183.6735342393457,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.1}",183.6735342393457
+sigmoid,month_dummies_plus_interactions,9,-184.81839130841558,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",184.81839130841558
+poly,baseline_7,30,-185.73787510751373,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",185.73787510751373
+sigmoid,month_dummies_plus_interactions,10,-185.93014848440944,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",185.93014848440944
+rbf,retail_event_calendar,23,-186.27853776053334,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.1}",186.27853776053334
+sigmoid,retail_event_calendar,7,-186.3222543200687,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",186.3222543200687
+rbf,retail_event_calendar,24,-186.7607340865567,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.1}",186.7607340865567
+rbf,retail_event_calendar,25,-187.25302502933025,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.1}",187.25302502933025
+rbf,baseline_7,31,-188.23818872882407,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.1}",188.23818872882407
+rbf,retail_event_calendar,26,-188.63793801821268,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.1}",188.63793801821268
+rbf,retail_event_calendar,27,-189.50569108022245,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.1}",189.50569108022245
+sigmoid,retail_event_calendar,8,-189.55530728329563,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",189.55530728329563
+sigmoid,retail_event_calendar,9,-190.60916381980016,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",190.60916381980016
+rbf,retail_event_calendar,28,-191.69705984532473,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.1}",191.69705984532473
+sigmoid,retail_event_calendar,10,-193.67501122994216,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",193.67501122994216
+rbf,baseline_7,32,-194.11114323822147,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 'scale'}",194.11114323822147
+rbf,retail_event_calendar,29,-194.29571610737037,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 'scale'}",194.29571610737037
+poly,baseline_7,31,-196.79362740158052,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",196.79362740158052
+poly,baseline_7,32,-196.9620820064434,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",196.9620820064434
+poly,retail_event_calendar,38,-197.4549690623892,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",197.4549690623892
+poly,retail_event_calendar,39,-198.19354764028958,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",198.19354764028958
+sigmoid,retail_event_calendar,11,-199.27220333567405,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",199.27220333567405
+sigmoid,retail_event_calendar,12,-200.16456892683854,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",200.16456892683854
+poly,month_dummies_plus_interactions,37,-205.17366191503527,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",205.17366191503527
+rbf,baseline_7,33,-205.44972176211817,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 'scale'}",205.44972176211817
+rbf,month_dummies_plus_interactions,29,-206.89995938401808,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.1}",206.89995938401808
+rbf,retail_event_calendar,30,-207.18043064137876,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.1}",207.18043064137876
+rbf,baseline_7,34,-208.54000775550432,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.1}",208.54000775550432
+poly,retail_event_calendar,40,-210.647283821046,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",210.647283821046
+poly,retail_event_calendar,41,-211.6162757988019,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",211.6162757988019
+rbf,retail_event_calendar,31,-211.74251430271997,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 'scale'}",211.74251430271997
+sigmoid,month_dummies_plus_interactions,11,-212.2959378172345,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",212.2959378172345
+poly,baseline_7,33,-213.01760955188118,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",213.01760955188118
+poly,retail_event_calendar,42,-214.82957142087292,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",214.82957142087292
+poly,baseline_7,34,-218.47704716863174,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",218.47704716863174
+sigmoid,month_dummies_plus_interactions,12,-221.07521489818066,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",221.07521489818066
+rbf,baseline_7,35,-221.2062970809016,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 'scale'}",221.2062970809016
+poly,baseline_7,35,-223.2768342550028,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",223.2768342550028
+poly,baseline_7,36,-225.03589522602087,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",225.03589522602087
+rbf,baseline_7,36,-227.9587814739951,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 1.0}",227.9587814739951
+rbf,baseline_7,37,-227.96217372732335,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 1.0}",227.96217372732335
+rbf,baseline_7,38,-228.44876527990436,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 1.0}",228.44876527990436
+rbf,baseline_7,38,-228.44876527990436,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 1.0}",228.44876527990436
+rbf,baseline_7,40,-228.66429804858183,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 1.0}",228.66429804858183
+rbf,baseline_7,41,-228.6654679338025,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 1.0}",228.6654679338025
+rbf,baseline_7,42,-229.13681082964516,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.1}",229.13681082964516
+rbf,month_dummies_plus_interactions,30,-229.71081301098263,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.1}",229.71081301098263
+rbf,month_dummies_plus_interactions,31,-229.82561762951147,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.1}",229.82561762951147
+rbf,month_dummies_plus_interactions,32,-230.06204149990094,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.1}",230.06204149990094
+poly,baseline_7,37,-230.58144556999162,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",230.58144556999162
+rbf,baseline_7,43,-230.98665545227007,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 1.0}",230.98665545227007
+rbf,baseline_7,44,-231.262286445241,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 1.0}",231.262286445241
+rbf,baseline_7,45,-231.34163332395687,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 1.0}",231.34163332395687
+rbf,retail_event_calendar,32,-232.4535899489461,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.1}",232.4535899489461
+rbf,retail_event_calendar,33,-232.54243020138085,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.1}",232.54243020138085
+rbf,month_dummies_plus_interactions,33,-232.98743140947911,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 'scale'}",232.98743140947911
+rbf,retail_event_calendar,34,-233.11629510594048,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 0.1}",233.11629510594048
+poly,baseline_7,38,-233.42715957419506,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",233.42715957419506
+poly,month_dummies_plus_interactions,38,-235.41964718623356,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",235.41964718623356
+poly,baseline_7,39,-236.98655125208074,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",236.98655125208074
+poly,baseline_7,40,-238.03072533301145,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",238.03072533301145
+rbf,retail_event_calendar,35,-238.06017214390772,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.1}",238.06017214390772
+poly,month_dummies_plus_interactions,39,-238.54750507637138,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",238.54750507637138
+poly,baseline_7,41,-239.28594920004667,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",239.28594920004667
+poly,month_dummies_plus_interactions,40,-241.12087138222117,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",241.12087138222117
+poly,baseline_7,42,-241.1687079731051,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",241.1687079731051
+rbf,month_dummies_plus_interactions,34,-244.1863367057962,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 0.1}",244.1863367057962
+rbf,baseline_7,46,-247.50396674218197,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 1.0}",247.50396674218197
+rbf,baseline_7,47,-247.5165178302882,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 1.0}",247.5165178302882
+rbf,baseline_7,48,-247.5961086779115,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 1.0}",247.5961086779115
+rbf,retail_event_calendar,36,-247.62315694194263,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.1}",247.62315694194263
+poly,baseline_7,43,-248.2364924606543,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",248.2364924606543
+poly,baseline_7,44,-248.6880383047328,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",248.6880383047328
+rbf,month_dummies_plus_interactions,35,-249.736484608261,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 1.0}",249.736484608261
+rbf,month_dummies_plus_interactions,36,-249.77922725127564,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 1.0}",249.77922725127564
+rbf,month_dummies_plus_interactions,37,-249.81923098559741,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 1.0}",249.81923098559741
+rbf,retail_event_calendar,37,-249.84752060610052,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 1.0}",249.84752060610052
+rbf,retail_event_calendar,38,-249.9284394069464,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 1.0}",249.9284394069464
+rbf,month_dummies_plus_interactions,38,-249.97673972411548,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 1.0}",249.97673972411548
+rbf,retail_event_calendar,39,-249.9926344153691,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 1.0}",249.9926344153691
+rbf,month_dummies_plus_interactions,39,-250.0375911017994,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 1.0}",250.0375911017994
+rbf,month_dummies_plus_interactions,40,-250.0403480594132,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 1.0}",250.0403480594132
+rbf,month_dummies_plus_interactions,41,-250.10578046199876,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 1.0}",250.10578046199876
+rbf,month_dummies_plus_interactions,42,-250.12738658691796,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 1.0}",250.12738658691796
+rbf,retail_event_calendar,40,-250.13146026953592,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 1.0}",250.13146026953592
+rbf,retail_event_calendar,41,-250.16909921205217,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 1.0}",250.16909921205217
+rbf,retail_event_calendar,42,-250.1720453626327,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 1.0}",250.1720453626327
+rbf,retail_event_calendar,43,-250.3081829888558,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 1.0}",250.3081829888558
+rbf,retail_event_calendar,44,-250.31287243088744,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 1.0}",250.31287243088744
+rbf,retail_event_calendar,45,-250.33401949667157,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 1.0}",250.33401949667157
+rbf,month_dummies_plus_interactions,43,-250.36478441160386,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 1.0}",250.36478441160386
+rbf,month_dummies_plus_interactions,44,-250.39557652552108,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 'scale'}",250.39557652552108
+rbf,month_dummies_plus_interactions,45,-252.62662630090944,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 1.0}",252.62662630090944
+rbf,retail_event_calendar,46,-252.64471642819117,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.2, 'svr__regressor__gamma': 1.0}",252.64471642819117
+poly,baseline_7,45,-252.8100062196477,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",252.8100062196477
+rbf,retail_event_calendar,47,-253.03687917410727,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 1.0}",253.03687917410727
+rbf,month_dummies_plus_interactions,46,-253.04736940775183,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.1, 'svr__regressor__gamma': 1.0}",253.04736940775183
+rbf,retail_event_calendar,48,-253.57811350039856,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 1.0}",253.57811350039856
+rbf,month_dummies_plus_interactions,47,-253.6120755752024,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 1.0}",253.6120755752024
+rbf,month_dummies_plus_interactions,48,-253.6962350288097,0.0,"{'svr__regressor__C': 100.0, 'svr__regressor__epsilon': 0.03, 'svr__regressor__gamma': 0.1}",253.6962350288097
+poly,month_dummies_plus_interactions,41,-261.69501711585815,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",261.69501711585815
+poly,month_dummies_plus_interactions,42,-262.66491012633395,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",262.66491012633395
+poly,retail_event_calendar,43,-263.3950934058173,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",263.3950934058173
+poly,baseline_7,46,-263.92121701657186,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",263.92121701657186
+poly,retail_event_calendar,44,-278.3232392189655,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",278.3232392189655
+poly,month_dummies_plus_interactions,43,-278.83782370387036,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",278.83782370387036
+poly,baseline_7,47,-283.9438238833139,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",283.9438238833139
+poly,baseline_7,48,-291.7668263557178,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",291.7668263557178
+sigmoid,baseline_7,9,-325.95648787043257,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",325.95648787043257
+poly,month_dummies_plus_interactions,44,-328.38173734409105,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 2, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",328.38173734409105
+sigmoid,baseline_7,10,-330.32245211646534,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",330.32245211646534
+poly,retail_event_calendar,45,-344.4796447877924,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",344.4796447877924
+poly,month_dummies_plus_interactions,45,-386.63596023551764,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",386.63596023551764
+sigmoid,baseline_7,11,-479.79899931061016,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",479.79899931061016
+poly,retail_event_calendar,46,-506.29625438466974,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",506.29625438466974
+poly,month_dummies_plus_interactions,46,-509.83413422344086,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",509.83413422344086
+sigmoid,baseline_7,12,-527.0251044519331,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",527.0251044519331
+sigmoid,month_dummies_plus_interactions,13,-650.0953759646669,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 1.0}",650.0953759646669
+sigmoid,baseline_7,13,-659.6626619463173,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 1.0}",659.6626619463173
+sigmoid,retail_event_calendar,13,-672.2767888744356,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 1.0}",672.2767888744356
+sigmoid,month_dummies_plus_interactions,14,-676.7947782502968,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 1.0}",676.7947782502968
+sigmoid,retail_event_calendar,14,-678.9576238433509,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 1.0}",678.9576238433509
+sigmoid,baseline_7,14,-684.0042332315544,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 1.0}",684.0042332315544
+sigmoid,month_dummies_plus_interactions,15,-687.4730061290405,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 1.0}",687.4730061290405
+sigmoid,month_dummies_plus_interactions,16,-695.7331824151856,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 1.0}",695.7331824151856
+poly,retail_event_calendar,47,-716.5869045704405,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",716.5869045704405
+sigmoid,baseline_7,15,-745.0577881308456,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 1.0}",745.0577881308456
+sigmoid,baseline_7,16,-762.1625134361291,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 1.0}",762.1625134361291
+sigmoid,retail_event_calendar,15,-775.6366598947216,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 1.0}",775.6366598947216
+sigmoid,retail_event_calendar,16,-798.7608153393162,0.0,"{'svr__regressor__C': 0.1, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 1.0}",798.7608153393162
+poly,retail_event_calendar,48,-814.8822024863103,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",814.8822024863103
+poly,month_dummies_plus_interactions,47,-934.9713962292539,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",934.9713962292539
+poly,month_dummies_plus_interactions,48,-944.1578121750691,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__degree': 3, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",944.1578121750691
+sigmoid,baseline_7,17,-1026.8067232698581,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",1026.8067232698581
+sigmoid,baseline_7,18,-1047.9690546562126,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",1047.9690546562126
+sigmoid,baseline_7,19,-1205.302773977637,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",1205.302773977637
+sigmoid,baseline_7,20,-1219.832501332759,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",1219.832501332759
+sigmoid,month_dummies_plus_interactions,17,-1298.3846391965735,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",1298.3846391965735
+sigmoid,month_dummies_plus_interactions,18,-1365.5717869032426,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",1365.5717869032426
+sigmoid,retail_event_calendar,17,-1413.0126492430693,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",1413.0126492430693
+sigmoid,retail_event_calendar,18,-1448.81498296425,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",1448.81498296425
+sigmoid,retail_event_calendar,19,-1455.9892868523375,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",1455.9892868523375
+sigmoid,retail_event_calendar,20,-1458.3307046813575,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",1458.3307046813575
+sigmoid,retail_event_calendar,21,-1459.9522325088735,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",1459.9522325088735
+sigmoid,retail_event_calendar,22,-1477.4535884260777,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",1477.4535884260777
+sigmoid,retail_event_calendar,23,-1516.109544308426,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",1516.109544308426
+sigmoid,month_dummies_plus_interactions,19,-1541.100619528942,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",1541.100619528942
+sigmoid,month_dummies_plus_interactions,20,-1577.308212423397,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",1577.308212423397
+sigmoid,month_dummies_plus_interactions,21,-1638.9412553983375,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",1638.9412553983375
+sigmoid,month_dummies_plus_interactions,22,-1666.0732743601554,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",1666.0732743601554
+sigmoid,retail_event_calendar,24,-1775.7632186567268,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",1775.7632186567268
+sigmoid,month_dummies_plus_interactions,23,-2060.6698408695743,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",2060.6698408695743
+sigmoid,month_dummies_plus_interactions,24,-2121.405153121976,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",2121.405153121976
+sigmoid,baseline_7,21,-3105.92617598885,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",3105.92617598885
+sigmoid,baseline_7,22,-3570.1747659454554,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",3570.1747659454554
+sigmoid,baseline_7,23,-4801.066057139239,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 'scale'}",4801.066057139239
+sigmoid,baseline_7,24,-4882.575405147102,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 'scale'}",4882.575405147102
+sigmoid,retail_event_calendar,25,-5867.180183767499,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 1.0}",5867.180183767499
+sigmoid,retail_event_calendar,26,-5870.164324019362,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 1.0}",5870.164324019362
+sigmoid,month_dummies_plus_interactions,25,-5959.805678676652,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 1.0}",5959.805678676652
+sigmoid,retail_event_calendar,27,-6714.860656502742,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 1.0}",6714.860656502742
+sigmoid,retail_event_calendar,28,-6868.05611303178,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 1.0}",6868.05611303178
+sigmoid,month_dummies_plus_interactions,26,-6926.925123174597,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 1.0}",6926.925123174597
+sigmoid,month_dummies_plus_interactions,27,-7156.938762273852,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 1.0}",7156.938762273852
+sigmoid,baseline_7,25,-7265.827794701488,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 1.0}",7265.827794701488
+sigmoid,baseline_7,26,-7348.592836943079,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 1.0}",7348.592836943079
+sigmoid,month_dummies_plus_interactions,28,-7349.506500993092,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 1.0}",7349.506500993092
+sigmoid,baseline_7,27,-8437.262972834364,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 1.0}",8437.262972834364
+sigmoid,baseline_7,28,-8445.61112383748,0.0,"{'svr__regressor__C': 1.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 1.0}",8445.61112383748
+sigmoid,baseline_7,29,-10371.437829078788,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",10371.437829078788
+sigmoid,baseline_7,30,-10557.197491250225,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",10557.197491250225
+sigmoid,baseline_7,31,-11750.785183021915,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",11750.785183021915
+sigmoid,baseline_7,32,-11789.861138151187,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",11789.861138151187
+sigmoid,month_dummies_plus_interactions,29,-12172.34247865033,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",12172.34247865033
+sigmoid,month_dummies_plus_interactions,30,-13089.512549087742,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",13089.512549087742
+sigmoid,month_dummies_plus_interactions,31,-14701.191212635918,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",14701.191212635918
+sigmoid,retail_event_calendar,29,-15614.08287377395,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",15614.08287377395
+sigmoid,month_dummies_plus_interactions,32,-16213.960482607943,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",16213.960482607943
+sigmoid,retail_event_calendar,30,-17228.471859592555,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",17228.471859592555
+sigmoid,retail_event_calendar,31,-18807.953546642722,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 0.1}",18807.953546642722
+sigmoid,retail_event_calendar,32,-21102.27975359706,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 0.1}",21102.27975359706
+sigmoid,retail_event_calendar,33,-62628.431308700776,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 1.0}",62628.431308700776
+sigmoid,month_dummies_plus_interactions,33,-65213.98804177388,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 1.0}",65213.98804177388
+sigmoid,month_dummies_plus_interactions,34,-65215.08900790296,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 1.0}",65215.08900790296
+sigmoid,retail_event_calendar,34,-65956.09462070363,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 1.0}",65956.09462070363
+sigmoid,month_dummies_plus_interactions,35,-67682.94460763222,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 1.0}",67682.94460763222
+sigmoid,month_dummies_plus_interactions,36,-68380.05659792232,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 1.0}",68380.05659792232
+sigmoid,retail_event_calendar,35,-71399.22128372821,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 1.0}",71399.22128372821
+sigmoid,retail_event_calendar,35,-71399.22128372821,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 1.0}",71399.22128372821
+sigmoid,baseline_7,33,-74037.74833082252,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 1.0}",74037.74833082252
+sigmoid,baseline_7,34,-74038.4823082419,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 1.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 1.0}",74038.4823082419
+sigmoid,baseline_7,35,-75326.27407327134,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.05, 'svr__regressor__gamma': 1.0}",75326.27407327134
+sigmoid,baseline_7,36,-75330.82473327157,0.0,"{'svr__regressor__C': 10.0, 'svr__regressor__coef0': 0.0, 'svr__regressor__epsilon': 0.15, 'svr__regressor__gamma': 1.0}",75330.82473327157

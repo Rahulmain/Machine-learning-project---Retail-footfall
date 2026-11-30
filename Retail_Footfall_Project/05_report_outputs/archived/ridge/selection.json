@@ -1,0 +1,11 @@
+{
+  "sha256": "30498560886eea87f23ed1d634039c4758fb2dcc9cc8ceea0c3eb625a3bdbaee",
+  "source": "Original saved predictions, normalized column names; not a new run",
+  "test_labels_loaded": false,
+  "selected": {
+    "feature_spec": "month_dummies_plus_interactions",
+    "parameters": {
+      "alpha": 3.0
+    }
+  }
+}

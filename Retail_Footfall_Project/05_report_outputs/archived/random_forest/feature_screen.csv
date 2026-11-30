@@ -1,0 +1,4 @@
+Model,Feature set,MAE,RMSE,Open days,Understaffed days,Understaffing rate (%),Short 1,Short 2,Short 3+,Missing employee-shifts,Max shortage
+Default Random Forest,baseline_7,113.5884,165.96760652910552,197,67,34.01015228426396,31,19,17,144,8
+Default Random Forest,retail_event_calendar,120.9822,165.45618844274154,197,60,30.456852791878173,33,13,14,117,8
+Default Random Forest,month_dummies_plus_interactions,127.69295,177.6327551171236,197,56,28.42639593908629,28,14,14,122,9

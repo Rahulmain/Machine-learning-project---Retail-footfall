@@ -1,0 +1,2 @@
+rows,columns,missing_values,duplicate_rows,duplicate_dates,missing_calendar_dates,incorrect_weekdays,negative_counts,zero_customer_days,zero_days_holiday_flagged,holiday_flagged_open_days,operating_days,sha256_train_file
+600,6,0,0,0,0,0,0,13,13,5,587,252251e36f1bb79ac439e13072b8dc751229c07be28f02aa90cd3e63f110c170

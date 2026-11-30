@@ -1,0 +1,31 @@
+Model,Transformed feature,Coefficient
+Ridge,categorical__Day of Week_Friday,29.77316780061456
+Ridge,categorical__Day of Week_Monday,-66.46882643539983
+Ridge,categorical__Day of Week_Saturday,113.12703132076052
+Ridge,categorical__Day of Week_Sunday,53.186308713030165
+Ridge,categorical__Day of Week_Thursday,-21.87668019101159
+Ridge,categorical__Day of Week_Tuesday,-60.82306157344074
+Ridge,categorical__Day of Week_Wednesday,-49.31113591334461
+Ridge,categorical__Weather_Cloudy,14.06875660452867
+Ridge,categorical__Weather_Rain,-13.466704311803593
+Ridge,categorical__Weather_Snow,-39.58698651721176
+Ridge,categorical__Weather_Storm,-36.42450601082153
+Ridge,categorical__Weather_Sunny,39.62033221968272
+Ridge,categorical__month_category_1,-55.54673053120647
+Ridge,categorical__month_category_10,-4.918187749737249
+Ridge,categorical__month_category_11,30.627610211510344
+Ridge,categorical__month_category_12,78.7956153959387
+Ridge,categorical__month_category_2,-38.54450800186304
+Ridge,categorical__month_category_3,-28.57110353545322
+Ridge,categorical__month_category_4,-14.31040125181144
+Ridge,categorical__month_category_5,-4.568956372880332
+Ridge,categorical__month_category_6,0.5829187776055492
+Ridge,categorical__month_category_7,8.531118336339235
+Ridge,categorical__month_category_8,32.735797322598685
+Ridge,categorical__month_category_9,-9.07009201439596
+Ridge,numeric__time_years,9.652198605706454
+Ridge,numeric__holiday_flag,1.1743732255854076
+Ridge,numeric__Promotion,70.04988725850806
+Ridge,numeric__is_payday_window,10.545209999766175
+Ridge,numeric__weekend_x_promotion,44.51120642843961
+Ridge,numeric__holiday_x_promotion,31.04137681823299

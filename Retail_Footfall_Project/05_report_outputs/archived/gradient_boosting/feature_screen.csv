@@ -1,0 +1,4 @@
+Feature set,MAE,RMSE,Operating days,Understaffed days,Understaffing rate (%),Short by 1,Short by 2,Short by 3+,Missing employee-shifts,Maximum shortage
+baseline_7,102.10196735262042,145.58282715692465,197,71,36.04060913705584,41,17,13,128,8
+retail_event_calendar,113.4182509871487,149.69963621233762,197,48,24.365482233502537,28,14,6,84,8
+month_dummies_plus_interactions,121.00510139909773,162.80916703271578,197,57,28.934010152284262,34,13,10,101,7

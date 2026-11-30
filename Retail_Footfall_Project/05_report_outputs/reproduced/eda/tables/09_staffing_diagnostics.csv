@@ -1,0 +1,2 @@
+operating_days,employees_per_customers,mean_required_staff,median_required_staff,min_required_staff,max_required_staff,share_within_10_customers_of_staff_boundary_pct,weekend_mean_required_staff,weekday_mean_required_staff
+587,90,10.969335604770016,10.0,5,23,24.020442930153322,13.929411764705883,9.762589928057555

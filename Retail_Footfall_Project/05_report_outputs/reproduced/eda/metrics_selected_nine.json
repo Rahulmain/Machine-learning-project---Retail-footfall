@@ -1,0 +1,232 @@
+{
+  "source": "train_600.csv",
+  "sha256": "252251e36f1bb79ac439e13072b8dc751229c07be28f02aa90cd3e63f110c170",
+  "quality": {
+    "rows": 600,
+    "columns": 6,
+    "missing_values": 0,
+    "duplicate_rows": 0,
+    "duplicate_dates": 0,
+    "missing_calendar_dates": 0,
+    "incorrect_weekdays": 0,
+    "negative_counts": 0,
+    "zero_customer_days": 13,
+    "zero_days_holiday_flagged": 13,
+    "holiday_flagged_open_days": 5,
+    "operating_days": 587,
+    "sha256_train_file": "252251e36f1bb79ac439e13072b8dc751229c07be28f02aa90cd3e63f110c170"
+  },
+  "quartiles": [
+    {
+      "Population": "All 600 training days",
+      "N": 600,
+      "Q1 (25%)": 727.5,
+      "Median (50%)": 875.5,
+      "Q3 (75%)": 1102.0
+    },
+    {
+      "Population": "Operating days only",
+      "N": 587,
+      "Q1 (25%)": 737.0,
+      "Median (50%)": 884.0,
+      "Q3 (75%)": 1110.0
+    }
+  ],
+  "weather": [
+    {
+      "Weather": "Sunny",
+      "All training days": 215,
+      "Share of all days (%)": 35.833333333333336,
+      "Operating days": 211,
+      "Mean customers (open)": 1026.6635071090047,
+      "Difference from Sunny (open)": 0.0
+    },
+    {
+      "Weather": "Cloudy",
+      "All training days": 158,
+      "Share of all days (%)": 26.333333333333332,
+      "Operating days": 154,
+      "Mean customers (open)": 943.8116883116883,
+      "Difference from Sunny (open)": -82.85181879731647
+    },
+    {
+      "Weather": "Rain",
+      "All training days": 135,
+      "Share of all days (%)": 22.5,
+      "Operating days": 132,
+      "Mean customers (open)": 910.0,
+      "Difference from Sunny (open)": -116.66350710900474
+    },
+    {
+      "Weather": "Snow",
+      "All training days": 73,
+      "Share of all days (%)": 12.166666666666666,
+      "Operating days": 71,
+      "Mean customers (open)": 809.3098591549295,
+      "Difference from Sunny (open)": -217.3536479540752
+    },
+    {
+      "Weather": "Storm",
+      "All training days": 19,
+      "Share of all days (%)": 3.1666666666666665,
+      "Operating days": 19,
+      "Mean customers (open)": 722.3684210526316,
+      "Difference from Sunny (open)": -304.2950860563732
+    }
+  ],
+  "associations": [
+    {
+      "Variable": "Day of week",
+      "eta_squared": 0.4598182211046054,
+      "kruskal_H": 280.907462659499,
+      "kruskal_p_naive": 1.0044771117535064e-57,
+      "point_biserial_r": NaN
+    },
+    {
+      "Variable": "Weekend indicator",
+      "eta_squared": 0.34328769534577663,
+      "kruskal_H": 198.03973974478262,
+      "kruskal_p_naive": 5.5926141211898854e-45,
+      "point_biserial_r": 0.5859075825979524
+    },
+    {
+      "Variable": "Month",
+      "eta_squared": 0.25396956876307225,
+      "kruskal_H": 145.87109805502095,
+      "kruskal_p_naive": 1.0378060967372321e-25,
+      "point_biserial_r": NaN
+    },
+    {
+      "Variable": "Promotion",
+      "eta_squared": 0.14001667554286093,
+      "kruskal_H": 69.50287891715425,
+      "kruskal_p_naive": 7.630305857860442e-17,
+      "point_biserial_r": 0.3741880216453499
+    }
+  ],
+  "weekend_mean_difference": 373.55422485540987,
+  "promotion_mean_difference": 236.17268026985187,
+  "extreme_observations": [
+    {
+      "Date": "2024-08-31",
+      "Customer number": 1998,
+      "Promotion": 1,
+      "is_weekend": true
+    },
+    {
+      "Date": "2024-12-21",
+      "Customer number": 1997,
+      "Promotion": 1,
+      "is_weekend": true
+    },
+    {
+      "Date": "2023-12-30",
+      "Customer number": 1846,
+      "Promotion": 1,
+      "is_weekend": true
+    },
+    {
+      "Date": "2024-09-01",
+      "Customer number": 1842,
+      "Promotion": 1,
+      "is_weekend": true
+    },
+    {
+      "Date": "2024-12-07",
+      "Customer number": 1824,
+      "Promotion": 1,
+      "is_weekend": true
+    },
+    {
+      "Date": "2024-08-24",
+      "Customer number": 1819,
+      "Promotion": 1,
+      "is_weekend": true
+    }
+  ],
+  "monthly": [
+    {
+      "month": 1,
+      "size": 60,
+      "mean": 725.4333333333333,
+      "Month": "January"
+    },
+    {
+      "month": 2,
+      "size": 57,
+      "mean": 776.2456140350877,
+      "Month": "February"
+    },
+    {
+      "month": 3,
+      "size": 60,
+      "mean": 816.8333333333334,
+      "Month": "March"
+    },
+    {
+      "month": 4,
+      "size": 58,
+      "mean": 882.6724137931035,
+      "Month": "April"
+    },
+    {
+      "month": 5,
+      "size": 60,
+      "mean": 951.15,
+      "Month": "May"
+    },
+    {
+      "month": 6,
+      "size": 60,
+      "mean": 996.6,
+      "Month": "June"
+    },
+    {
+      "month": 7,
+      "size": 51,
+      "mean": 1014.4313725490196,
+      "Month": "July"
+    },
+    {
+      "month": 8,
+      "size": 31,
+      "mean": 1124.8387096774193,
+      "Month": "August"
+    },
+    {
+      "month": 9,
+      "size": 29,
+      "mean": 940.2758620689655,
+      "Month": "September"
+    },
+    {
+      "month": 10,
+      "size": 31,
+      "mean": 928.3225806451613,
+      "Month": "October"
+    },
+    {
+      "month": 11,
+      "size": 30,
+      "mean": 1065.1,
+      "Month": "November"
+    },
+    {
+      "month": 12,
+      "size": 60,
+      "mean": 1230.5333333333333,
+      "Month": "December"
+    }
+  ],
+  "staffing": {
+    "operating_days": 587,
+    "employees_per_customers": 90,
+    "mean_required_staff": 10.969335604770016,
+    "median_required_staff": 10.0,
+    "min_required_staff": 5,
+    "max_required_staff": 23,
+    "share_within_10_customers_of_staff_boundary_pct": 24.020442930153322,
+    "weekend_mean_required_staff": 13.929411764705883,
+    "weekday_mean_required_staff": 9.762589928057555
+  }
+}

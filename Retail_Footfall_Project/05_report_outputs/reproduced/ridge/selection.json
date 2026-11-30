@@ -1,0 +1,27 @@
+{
+  "selected": {
+    "feature_spec": "month_dummies_plus_interactions",
+    "columns": [
+      "Day of Week",
+      "Weather",
+      "month_category",
+      "time_years",
+      "holiday_flag",
+      "Promotion",
+      "is_payday_window",
+      "weekend_x_promotion",
+      "holiday_x_promotion"
+    ],
+    "parameters": {
+      "alpha": 3.0
+    },
+    "transformed_features": 30,
+    "validation_metrics": {
+      "MAE": 98.12875583417491,
+      "RMSE": 137.62787189134087
+    },
+    "refitted_open_days": 784
+  },
+  "sha256": "30498560886eea87f23ed1d634039c4758fb2dcc9cc8ceea0c3eb625a3bdbaee",
+  "test_labels_loaded": false
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": "2006e8944555dbb89a13b47cdb3021ae50b1672b56daf15e0c167dcdf1456a3e",
+  "source": "Original saved predictions, normalized column names; not a new run",
+  "test_labels_loaded": false,
+  "selected": {
+    "feature_spec": "month_dummies_plus_interactions",
+    "parameters": {
+      "kernel": "linear",
+      "C": 10.0,
+      "epsilon": 0.2
+    }
+  }
+}

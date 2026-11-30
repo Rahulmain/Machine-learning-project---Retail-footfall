@@ -1,0 +1,30 @@
+Figure 1. Distribution of customer footfall across the 587 operating days, with the first quartile, median and third quartile marked.
+Figure 2. Frequency and percentage distribution of weather categories across all 600 training observations.
+Figure 3. Mean operating-day customer footfall by weather category, with the number of observations shown for each group.
+Figure 4. Unadjusted categorical associations of day of week, weekend status, month and promotion with customer footfall, measured using eta-squared (η²).
+Figure 5. Mean customer footfall by day of week, with dashed lines indicating the pooled weekday and weekend means.
+Figure 6. Comparison of mean customer footfall on promotional and non-promotional operating days.
+Figure 7. Daily operating-day customer footfall over the training period, highlighting the six extreme high-demand observations flagged by both Z-score and MAD.
+Figure 8. Mean operating-day customer footfall by calendar month across the training period.
+
+RF Figure 1 — Comparison of validation MAE and RMSE for three feature configurations using the default Random Forest.
+RF Figure 2 — Minimum operating-day validation MAE across the grid for each bootstrap, bootstrap sample fraction, estimator count and feature sampling setting.
+RF Figure 3 — Actual and predicted daily customer footfall across the 200-day test period for the tuned Random Forest.
+RF Figure 4 — Distribution of understaffed, exactly staffed and overstaffed operating days with zero and one additional employee.
+RF Figure 5 — Lost contribution profit and excess labor expenditure with zero and one additional employee.
+
+GB Figure 1. Minimum operating-day validation MAE for each tested Gradient Boosting hyperparameter value with learning rate 0.05 and 300 estimators fixed.
+GB Figure 2. Actual and predicted daily customer footfall over the 200-day test period for the refitted Gradient Boosting model.
+GB Figure 3. Operating-day staffing outcomes and financial loss components for tuned Gradient Boosting under zero and uniform +1 employee buffers.
+
+Comparison Figure 1. Mean absolute customer-footfall prediction error across the chronological validation and test periods for the six retained models.
+Comparison Figure 2. Lost contribution profit and excess labor expenditure under a uniform one-employee buffer across validation and test operating days, ordered by validation financial loss.
+LR Figure 1. Validation MAE and RMSE across six Linear Regression feature configurations, ranked by MAE; the month-indicator and promotion-interaction specification achieved the lowest validation MAE.
+LR Figure 2. Actual and frozen predicted daily customer footfall over the 200-day test period (8 February–26 August 2026), including four predetermined store closures.
+LR Figure 3. Distribution of understaffed, exactly staffed and overstaffed operating days before and after adding a uniform one-employee buffer to Linear Regression staffing predictions (n=196).
+Ridge Figure 1 — Minimum validation MAE across six feature configurations and the regularization-strength search for the selected feature set.
+Ridge Figure 2 — Actual and predicted daily customer footfall across the 200-day test period after refitting Ridge Regression.
+Ridge Figure 3 — Distribution of staffing outcomes across 196 operating test days before and after the uniform +1 employee buffer.
+EN Figure 1 — Minimum validation MAE across six feature configurations and the joint alpha–L1 ratio search for the selected feature set.
+EN Figure 2 — Actual and predicted daily customer footfall across the 200-day test period after refitting Elastic Net Regression.
+EN Figure 3 — Distribution of staffing outcomes across 196 operating test days before and after the uniform +1 employee buffer.

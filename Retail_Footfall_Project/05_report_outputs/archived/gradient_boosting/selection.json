@@ -1,0 +1,19 @@
+{
+  "sha256": "1b9d5790eb5458a620d28a0d89caffc8c9a60e52f984ef1617d6e460b63822fc",
+  "source": "Original saved predictions, normalized column names; not a new run",
+  "test_labels_loaded": false,
+  "selected": {
+    "feature_spec": "baseline_7",
+    "parameters": {
+      "learning_rate": 0.05,
+      "n_estimators": 300,
+      "loss": "huber",
+      "alpha": 0.9,
+      "max_depth": 3,
+      "max_features": 0.7,
+      "min_samples_leaf": 7,
+      "min_samples_split": 2,
+      "subsample": 0.8
+    }
+  }
+}

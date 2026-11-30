@@ -1,0 +1,31 @@
+Model,Transformed feature,Coefficient
+Elastic Net,categorical__Day of Week_Friday,30.916064712646865
+Elastic Net,categorical__Day of Week_Monday,-64.72246559743331
+Elastic Net,categorical__Day of Week_Saturday,113.59446768831374
+Elastic Net,categorical__Day of Week_Sunday,53.92021070532163
+Elastic Net,categorical__Day of Week_Thursday,-20.354179211562112
+Elastic Net,categorical__Day of Week_Tuesday,-59.07101833318986
+Elastic Net,categorical__Day of Week_Wednesday,-47.679246887029535
+Elastic Net,categorical__Weather_Cloudy,13.865961427521476
+Elastic Net,categorical__Weather_Rain,-13.36540810971912
+Elastic Net,categorical__Weather_Snow,-39.23792659001784
+Elastic Net,categorical__Weather_Storm,-36.10168076006533
+Elastic Net,categorical__Weather_Sunny,39.40897479454175
+Elastic Net,categorical__month_category_1,-53.64333812109817
+Elastic Net,categorical__month_category_10,-3.415170830878601
+Elastic Net,categorical__month_category_11,31.76626244789665
+Elastic Net,categorical__month_category_12,79.88561651820605
+Elastic Net,categorical__month_category_2,-36.873666457994105
+Elastic Net,categorical__month_category_3,-26.985235083494075
+Elastic Net,categorical__month_category_4,-12.82125282094635
+Elastic Net,categorical__month_category_5,-3.042396374140197
+Elastic Net,categorical__month_category_6,1.937045868094259
+Elastic Net,categorical__month_category_7,9.797866046479877
+Elastic Net,categorical__month_category_8,33.94761780156595
+Elastic Net,categorical__month_category_9,-7.562198941028067
+Elastic Net,numeric__time_years,9.616775964518895
+Elastic Net,numeric__holiday_flag,1.128101138186288
+Elastic Net,numeric__Promotion,69.39912615565251
+Elastic Net,numeric__is_payday_window,10.380254831412376
+Elastic Net,numeric__weekend_x_promotion,45.169606756364345
+Elastic Net,numeric__holiday_x_promotion,30.963551192194437

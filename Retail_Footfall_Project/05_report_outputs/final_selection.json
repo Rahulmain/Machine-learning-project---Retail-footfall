@@ -1,0 +1,7 @@
+{
+  "source": "archived",
+  "model": "Gradient Boosting",
+  "policy": "+1",
+  "selection": "minimum validation financial loss among selected configurations under uniform +1",
+  "validation_loss": 13520
+}

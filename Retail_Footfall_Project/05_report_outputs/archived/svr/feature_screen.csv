@@ -1,0 +1,4 @@
+Type,Features,MAE,RMSE,Open days,Understaffed days,UR (%),Short by 1,Short by 2,Short by 3+,Missing employee-shifts,Maximum shortage
+Default SVR (RBF),retail_event_calendar,122.80659232231756,171.47365891700167,197,67,34.01015228426396,35,20,12,134,10
+Default SVR (RBF),month_dummies_plus_interactions,125.573120288881,178.16053579062827,197,67,34.01015228426396,31,22,14,141,11
+Default SVR (RBF),baseline_7,141.47266595625192,201.4411545900564,197,59,29.9492385786802,22,16,21,151,13
